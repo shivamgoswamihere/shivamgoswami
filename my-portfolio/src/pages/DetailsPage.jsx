@@ -41,6 +41,21 @@ const DetailsPage = () => {
         <div className={panel}>
           <h1 className="text-2xl font-bold text-white">{detail.heading}</h1>
           <p className="mt-2 text-lg text-[#b6b7bb]">{detail.long_description}</p>
+          {detail.links?.length > 0 && (
+            <div className="mt-4 flex flex-wrap gap-3">
+              {detail.links.map((link) => (
+                <a
+                  key={link.url}
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-10 items-center rounded-lg border border-white/25 px-4 text-sm font-medium text-white transition-colors hover:bg-white/10"
+                >
+                  {link.label} &nearr;
+                </a>
+              ))}
+            </div>
+          )}
         </div>
 
         <div className="flex flex-col lg:flex-row">

@@ -7,6 +7,49 @@ import ProjectMedia from '../components/ProjectMedia';
 export const projects = [
   {
     kind: "personal",
+    route: "queue-management-system",
+    heading: "Queue Management System (QMS)",
+    short_description: "A full-stack, mobile-first queue platform with role-based portals, QR code tracking, WhatsApp notifications, and UPI integration.",
+    long_description: "Identified chaotic clinic waiting rooms and zero wait-time visibility as a real-world gap, then designed and built an end-to-end, mobile-first Queue Management System from scratch to live deployment. It replaces manual waiting-room guesswork with role-based dashboards, atomic token numbering, dynamic wait-time estimation, and a no-login live tracker accessible by QR code.",
+    links: [
+      { label: "Live Demo", url: "https://qms-alpha-two.vercel.app" },
+      { label: "GitHub", url: "https://github.com/shivamgoswamihere/QMS" },
+    ],
+    sections: [
+      {
+        heading: "Tech Stack",
+        items: [
+          "Frontend -> Next.js 16, React 19, TypeScript, Tailwind CSS v4",
+          "Backend -> Node.js, Express 5, TypeScript, REST APIs",
+          "Database -> MongoDB Atlas (Mongoose)",
+          "Integrations -> WhatsApp Cloud API, UPI Payments, QR Code Generation",
+          "Testing & AI Workflow -> Playwright E2E, Claude, Antigravity, Vercel",
+        ],
+      },
+      {
+        heading: "Features",
+        items: [
+          "No-login live token tracker with real-time polling",
+          "Atomic token numbering and dynamic wait-time estimation",
+          "Local QR code generation for instant check-in & tracking",
+          "WhatsApp notifications and UPI payment integration",
+          "Continuous deployment on Vercel (dev → qa → main)",
+        ],
+      },
+      {
+        heading: "User Roles",
+        items: [
+          "Receptionist: Manage walk-ins, approve bookings, call next, and advance live queues",
+          "Doctor: Distraction-free console showing active patient, visit context, and waiting tokens",
+          "Admin: Onboard and manage clinics, doctors, and platform settings",
+          "Patient: Book slots and track live turn status with zero app install required",
+        ],
+      },
+    ],
+    media: ProjectMedia.qms,
+  },
+  {
+    kind: "personal",
     route: "real-estate-application",
     heading: "Real Estate Application",
     short_description: "A full-stack web application for real estate listings, built with React and Node.js.",

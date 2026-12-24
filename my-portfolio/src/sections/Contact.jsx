@@ -2,7 +2,7 @@ import RevealHeading from '../components/RevealHeading';
 import { useState } from 'react';
 
 export const EMAIL = "shivamg1008@gmail.com";
-export const RESUME_URL = "/resume.pdf";
+export const RESUME_URL = "/Shivam_Goswami_Resume.pdf";
 
 const icon = name => `https://img.icons8.com/color/48/${name}.png`;
 
